@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salao em marilia Celina Gonçalves Espaço de Beleza</title>
+<meta name="description" content="Salao em marilia Celina Gonçalves Espaço de Beleza — Cabeleireiro — em Fragata, Marília — nota 5,0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23f4ede7%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2256%25%22%20text-anchor%3D%22middle%22%20font-family%3D%22serif%22%20font-size%3D%2234%22%20fill%3D%22%232a1a1e%22%3ESE%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap">
+<style>
+:root{ --bg:#f4ede7; --fg:#2a1a1e; --muted:#6e5460; --line:#e0cfc9; --wine:#6e1f33; --blush:#d29090; --display:'Italiana', Didot, serif; --body:'Outfit', system-ui, sans-serif; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+header{padding:32px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+header .brand{font-family:var(--display);font-size:1.8rem;color:var(--wine)}
+nav a{color:var(--fg);text-decoration:none;margin-left:18px;font-weight:500;font-size:.9rem;letter-spacing:.05em;text-transform:uppercase}
+.marquee{background:var(--wine);color:#fff;padding:10px 0;overflow:hidden;border-top:1px solid var(--wine);border-bottom:1px solid var(--wine)}
+.marquee-inner{display:inline-block;white-space:nowrap;animation:scroll 30s linear infinite;font-family:var(--display);font-size:1.1rem;letter-spacing:.05em}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero{padding:80px 0;text-align:center;border-radius:0 0 60px 60px;background:#fff}
+@media (max-width:600px){.hero{border-radius:0}}
+.eyebrow{display:block;font-family:var(--display);font-style:italic;color:var(--blush);font-size:1.2rem;margin-bottom:14px}
+h1{font-family:var(--display);font-size:clamp(2.6rem,6vw,5rem);line-height:.95;margin:0 0 22px;color:var(--wine);font-weight:400}
+.name-long{font-size:clamp(2.2rem,5vw,3.6rem)}
+.intro{font-size:1.15rem;color:var(--muted);max-width:54ch;margin:0 auto 26px;font-family:var(--display);font-style:italic}
+.btn{display:inline-block;padding:14px 28px;background:var(--wine);color:#fff;border-radius:0;text-decoration:none;font-weight:500;border:none;cursor:pointer;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase}
+.btn.outline{background:transparent;border:1px solid var(--wine);color:var(--wine)}
+.hero-photo,.hero-fallback{margin:32px auto 0;width:240px;height:240px;border-radius:50%;background:var(--blush);overflow:hidden;border:4px solid #fff;box-shadow:0 18px 50px -20px rgba(0,0,0,.3)}
+.hero-fallback{display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:4rem;color:#fff}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.proof{margin-top:18px;color:var(--blush);font-family:var(--display);font-style:italic}
+.proof strong{color:var(--wine);font-weight:700}
+section{padding:80px 0;border-top:1px solid var(--line)}
+section h2{font-family:var(--display);font-size:2.6rem;margin:0 0 28px;text-align:center;color:var(--wine);font-weight:400}
+.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.services li{padding:32px 24px;background:#fff;text-align:center;border-radius:0 0 24px 24px}
+.services li strong{display:block;font-family:var(--display);font-size:1.3rem;margin-bottom:6px;color:var(--wine)}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;text-align:center}
+.steps li{padding:24px}
+.steps li .num{display:block;font-family:var(--display);font-size:2.5rem;color:var(--blush);margin-bottom:6px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.review{padding:28px;background:#fff;border-radius:0 0 24px 24px}
+.review-head{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--wine);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:var(--display)}
+.review-head strong{display:block}
+.review-head .when,.review-head .rating{display:block;color:var(--muted);font-size:.85rem}
+.review blockquote{margin:0;white-space:pre-line;font-family:var(--display);font-style:italic}
+.hours{width:100%;border-collapse:collapse;background:#fff}
+.hours tr{border-bottom:1px solid var(--line)}
+.hours th,.hours td{text-align:left;padding:14px 16px;font-weight:400;text-align:center}
+.hours th{font-weight:600}
+.hours tr.is-today th{color:var(--wine);font-family:var(--display)}
+.hours tr.is-closed{color:var(--muted)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips li{padding:6px 14px;background:#fff;border:1px solid var(--line);font-size:.85rem}
+.faq-item{padding:18px 0;border-bottom:1px solid var(--line);text-align:center}
+.faq-item summary{cursor:pointer;font-family:var(--display);font-size:1.15rem;color:var(--wine)}
+.faq-item p{margin:12px 0 0;color:var(--muted)}
+.cta{padding:96px 0;text-align:center;background:var(--wine);color:#fff;border-top:none}
+.cta h2{font-family:var(--display);color:#fff;font-weight:400}
+.cta .btn{background:#fff;color:var(--wine)}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+
+<style id="gm-extra-style">
+:root {
+  --g-bg: #f4ede7;
+  --g-ink: #2a1a1e;
+  --g-muted: color-mix(in srgb, #2a1a1e 50%, #f4ede7);
+  --g-line: color-mix(in srgb, #2a1a1e 12%, #f4ede7);
+  --g-card: color-mix(in srgb, #f4ede7 70%, #2a1a1e 4%);
+  --sans: 'Italiana', 'Outfit', system-ui, sans-serif;
+  --serif: 'Italiana', Georgia, serif;
+}
+.gmx { font-family: var(--sans); width: min(1180px, calc(100% - 80px)); margin: 64px auto; }
+img { max-width: 100%; }
+.hero > * { min-width: 0; }
+@media (max-width: 860px) { .gmx { width: calc(100% - 48px); } }
+@media (max-width: 600px) { .gmx { width: calc(100% - 32px); } }
+.gmx h2 { font-family: var(--serif); font-size: 2rem; margin: 0 0 8px; color: var(--g-ink); }
+.gmx .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--g-muted); margin-bottom: 6px; }
+.gmx .lead { color: var(--g-muted); margin: 0 0 24px; max-width: 64ch; }
+.gmx-gallery .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+@media (max-width: 600px) { .gmx-gallery .grid { grid-template-columns: 1fr; } }
+.gmx-shot { margin: 0; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 14px; overflow: hidden; }
+.gmx-shot:first-child { grid-column: span 2; }
+@media (max-width: 600px) { .gmx-shot:first-child { grid-column: auto; } }
+.gmx-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.gmx-shot:hover img { transform: scale(1.035); }
+.gmx-shot figcaption { padding: 8px 12px; font-size: 13px; color: var(--g-muted); }
+.gmx-data .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .gmx-data .cards { grid-template-columns: 1fr; } }
+.gmx-card { padding: 16px; border: 1px solid var(--g-line); border-radius: 14px; background: var(--g-card); min-width: 0; overflow-wrap: anywhere; }
+.gmx-card-wide { grid-column: span 2; }
+@media (max-width: 760px) { .gmx-card-wide { grid-column: auto; } }
+.gmx-card h3 { font-family: var(--serif); margin: 0 0 10px; font-size: 1.1rem; }
+.gmx-card p, .gmx-card li { font-size: 14px; color: var(--g-ink); }
+.gmx-card ul { padding-left: 18px; margin: 6px 0; }
+.gmx-rating { display: flex; align-items: baseline; gap: 8px; font-family: var(--serif); }
+.gmx-rating .num { font-size: 2.4rem; font-weight: 700; }
+.gmx-rating .stars { color: var(--g-muted); }
+.gmx-bars { display: grid; grid-template-columns: 60px 1fr 40px; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; }
+.gmx-bars .bar { height: 8px; background: var(--g-line); border-radius: 4px; overflow: hidden; }
+.gmx-bars .bar > i { display: block; height: 100%; background: var(--g-ink); }
+.gmx-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.gmx-chips li { padding: 4px 10px; border: 1px solid var(--g-line); border-radius: 999px; font-size: 12px; }
+.gmx-attrib { margin-top: 18px; font-size: 12px; color: var(--g-muted); }
+.gmx-more { margin-top: 18px; border: 1px solid var(--g-line); border-radius: 14px; padding: 14px 18px; background: var(--g-card); }
+.gmx-more summary { cursor: pointer; color: var(--g-ink); font-size: 14px; }
+.gmx-more .grid { margin-top: 14px; }
+details.gmx-technical { font-size: 12px; color: var(--g-muted); }
+details.gmx-technical summary { cursor: pointer; padding: 8px 0; }
+.gmx-btns a { display: inline-block; margin-right: 8px; margin-top: 6px; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 999px; text-decoration: none; color: var(--g-ink); font-size: 12px; }
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; align-items: flex-start; gap: 8px 16px; }
+  header nav { width: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  header nav a { margin-left: 0; }
+}
+</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand">Salao em marilia Celina Gonçalves Espaço de Beleza</div><nav><a href="#sobre">Sobre</a><a href="#menu">Menu</a><a href="#avaliacoes">Avaliacoes</a><a href="#faq">FAQ</a></nav></header>
+<div class="marquee"><div class="marquee-inner">Salao em marilia Celina Gonçalves Espaço de Beleza · beleza, ritual e detalhe · Fragata, Marília · Salao em marilia Celina Gonçalves Espaço de Beleza · beleza, ritual e detalhe · Fragata, Marília · Salao em marilia Celina Gonçalves Espaço de Beleza · beleza, ritual e detalhe · Fragata, Marília · Salao em marilia Celina Gonçalves Espaço de Beleza · beleza, ritual e detalhe · Fragata, Marília · </div></div>
+
+<section class="hero">
+  <span class="eyebrow">Salao de beleza · Fragata, Marília</span>
+  <h1 class="long">Salao em marilia Celina Gonçalves Espaço de Beleza: beleza, ritual e detalhe</h1>
+  <p class="intro">Em Fragata, Marília, cafe quente e atendimento com calma.</p>
+  <a href="#contato" class="btn">Reservar horario</a>
+  <p class="proof"><strong>5,0</strong> com 11 avaliacoes no Google</p>
+  <img class="hero-photo" src="assets/foto-1.jpg" alt="Salao em marilia Celina Gonçalves Espaço de Beleza" loading="eager" decoding="async">
+</section>
+
+<section id="sobre"><h2>Sobre</h2><p class="intro">Em Fragata, Marília, cafe quente e atendimento com calma.</p></section>
+
+<section id="menu"><h2>Menu</h2><ul class="services"><li><strong>Corte</strong><span>Cortes classicos e modernos.</span></li><li><strong>Coloracao</strong><span>Mechas, luzes, coloracao global.</span></li><li><strong>Tratamentos</strong><span>Hidratacao, nutricao e reconstrucao.</span></li><li><strong>Maquiagem</strong><span>Social e para eventos.</span></li></ul></section>
+
+<section id="passos"><h2>Como funciona</h2><ol class="steps"><li><span class="num">1</span><div class="step-body"><strong>Reserva</strong><div>Por WhatsApp.</div></div></li><li><span class="num">2</span><div class="step-body"><strong>Diagnostico</strong><div>Conversa sobre o que voce quer.</div></div></li><li><span class="num">3</span><div class="step-body"><strong>Resultado</strong><div>Foto de antes e depois.</div></div></li></ol></section>
+
+<section id="avaliacoes"><h2>O que dizem os clientes</h2><div class="reviews"><figure class="review">
+      <div class="review-head"><span class="avatar">CR</span><div><strong>Camila Regina</strong><span class="when">11 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Amei o atendimento. E o resultado do meu cabelo foi impecável. Amo</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">MM</span><div><strong>Magno Monteiro Gonçalves</strong><span class="when">11 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Amei o espaço e lindo e o atendimento perfeito e muito profissional,  obrogado Celina.</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">IL</span><div><strong>isabelle leandro</strong><span class="when">11 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Salão maravilhoso, atendimento impecável, e trabalho excelente, atendeu todas as minhas expectativas</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">HF</span><div><strong>Haydee Faria</strong><span class="when">11 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Parabéns pelo seu desempenho,vc é ótima, amei meu cabelo ,super indico</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">JÍ</span><div><strong>José Ítalo De Vasconcelos</strong><span class="when">11 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Trabalho excelente, ótima  profissional, super indico</blockquote>
+    </figure></div></section>
+
+<section id="horarios"><h2>Horarios</h2><table class="hours">
+    <tbody><tr class=" "><th>Segunda</th><td>08:00–18:00</td></tr><tr class="is-today is-closed"><th>Terca <em>hoje</em></th><td>Fechado</td></tr><tr class=" "><th>Quarta</th><td>08:00–18:00</td></tr><tr class=" "><th>Quinta</th><td>08:00–18:00</td></tr><tr class=" "><th>Sexta</th><td>08:00–18:00</td></tr><tr class=" is-closed"><th>Sabado</th><td>Fechado</td></tr><tr class=" is-closed"><th>Domingo</th><td>Fechado</td></tr></tbody>
+  </table></section>
+
+
+
+<section id="faq"><h2>Perguntas frequentes</h2><details class="faq-item"><summary>Atende domingo?</summary><p>Consulte horarios atualizados.</p></details><details class="faq-item"><summary>Pode levar meu produto?</summary><p>Pode, com orientacao do profissional.</p></details></section>
+
+<main></main>
+
+    <section class="gmx gmx-gallery" id="fotos">
+      <div class="kicker">Google Maps · 4 fotos</div>
+      <h2>Fotos publicas do Salao em marilia Celina Gonçalves Espaço de Beleza no Google Maps</h2>
+      <p class="lead">Capa, fotos do perfil e fotos anexadas as avaliacoes, como estao no Google.</p>
+      <details class="gmx-more"><summary>Ver as 4 fotos publicas</summary><div class="grid">
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLfrfWpCMiEcPFJ22ARKbbKeDFtS6HwxEInbzfkHay0z4wyU4BWx-8_etY-tg5A8sqAe7l9zA5LsqJSDB_6XTUex3M-2iYfCLdUdxtmkRTIlsyePWA4yTmjZN8wq1KSAPxQJZ13HxiblgRo=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-1.jpg" alt="Salao em marilia Celina Gonçalves Espaço de Beleza — Foto publica (destaque)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto principal do Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a-/ALV-UjXfFAN7V_TW_8_GP-gjRK0QiKURgkhiGDLY9ik2n40rPyJWkKywBQ=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-2.jpg" alt="Salao em marilia Celina Gonçalves Espaço de Beleza — Foto de Magno Monteiro Gonçalves no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Magno Monteiro Gonçalves no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a-/ALV-UjW-zuheGfH36oztDB8kNxaM91ykDrdWl9kgn8PEBjy0JYhHJlc9pg=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-3.jpg" alt="Salao em marilia Celina Gonçalves Espaço de Beleza — Foto de Camila Regina no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Camila Regina no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a-/ALV-UjWAfQmxrpTXLC3AGUcjNva2TtyiZ4KX_-JRdKAE5thZGC9BI6OgQA=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-4.jpg" alt="Salao em marilia Celina Gonçalves Espaço de Beleza — Foto de isabelle leandro no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de isabelle leandro no Google Maps</figcaption>
+          </figure></div></details>
+      <p class="gmx-attrib">Atribuicao: fotos publicas do Google Maps. Clique para abrir em tamanho maior.</p>
+    </section>
+    <section class="gmx gmx-data" id="ficha-google">
+      <div class="kicker">Ficha publica do Google Maps</div>
+      <h2>Informacoes verificadas no Google</h2>
+      <p class="lead">O que o Google mostra quando alguem pesquisa por este negocio. A ficha e parte do site.</p>
+      <div class="cards">
+      <div class="gmx-card gmx-card-wide">
+        <h3>Localizacao</h3>
+        <p>Av. Féres Matar, 31, Fragata, Marília - São Paulo, 17521-460</p>
+        <p><strong>Plus Code:</strong> Q3C7+HF Fragata, Marília - SP</p>
+        <p><strong>Coordenadas:</strong> -22.2285422, -49.936316</p>
+        <div class="gmx-btns">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-22.2285422,-49.936316" target="_blank" rel="noopener">Tracar rota</a>
+          <a href="https://www.google.com/maps/place/Salao+em+marilia+Celina+Gon%C3%A7alves+Espa%C3%A7o+de+Beleza/@-22.2172,-49.95001,13z/data=!4m6!3m5!1s0x868189e58003014d:0xf585fbf2f358ff7a!8m2!3d-22.2285422!4d-49.936316!16s%2Fg%2F11yrw0kqs3?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          
+        </div>
+      </div>
+      <div class="gmx-card">
+        <h3>Contato</h3>
+        <p><strong>Telefone:</strong> <a href="tel:14996821561">(14) 99682-1561</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5514996821561" target="_blank" rel="noopener">(14) 99682-1561</a></p>
+        
+        
+      </div>
+      <div class="gmx-card">
+        <h3>Categorias no Google</h3>
+        <ul><li>Cabeleireiro</li></ul>
+      </div>
+      <div class="gmx-card gmx-card-wide">
+        <h3>Horarios da semana</h3>
+        <table style="width:100%;border-collapse:collapse">
+          <tbody><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Segunda</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Terca (hoje)</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quarta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quinta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sexta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sabado</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Domingo</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr></tbody>
+        </table>
+      </div>
+      <div class="gmx-card">
+        <h3>Reputacao no Google</h3>
+        <div class="gmx-rating"><span class="num">5,0</span><span class="stars">★★★★★</span></div>
+        <p>11 avaliacoes</p>
+        
+          <div class="gmx-bars"><span>5★</span><span class="bar"><i style="width:100%"></i></span><span style="text-align:right;color:var(--g-muted)">100%</span></div>
+        
+          <div class="gmx-bars"><span>4★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>3★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>2★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>1★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+        <p><a href="https://www.google.com/maps/place/Salao+em+marilia+Celina+Gon%C3%A7alves+Espa%C3%A7o+de+Beleza/@-22.2172,-49.95001,13z/data=!4m6!3m5!1s0x868189e58003014d:0xf585fbf2f358ff7a!8m2!3d-22.2285422!4d-49.936316!16s%2Fg%2F11yrw0kqs3?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ler todas as avaliacoes</a></p>
+      </div>
+    <div class="gmx-card gmx-card-wide">
+      <details class="gmx-technical">
+        <summary>Dados tecnicos do perfil</summary>
+        <p><strong>Place ID:</strong> ChIJTQEDgOWJgYYRev9Y8_L7hfU<br><strong>CID:</strong> 17691823732078215034<br><strong>Data ID:</strong> 0x868189e58003014d:0xf585fbf2f358ff7a<br><strong>Fuso:</strong> America/Sao_Paulo<br><strong>Proprietario:</strong> Salao em marilia Celina Gonçalves Espaço de Beleza (proprietário)</p>
+      </details>
+    </div></div>
+      <p class="gmx-attrib">Fonte: perfil publico no Google Maps, consultado em 15/12/2026.</p>
+    </section><section class="cta" id="contato"><h2>Reservar horario</h2><a href="https://wa.me/5514996821561" class="btn">Reservar horario</a></section>
+<footer><div>© 2026 Salao em marilia Celina Gonçalves Espaço de Beleza — Fragata, Marília</div><div><a href="https://www.google.com/maps/place/Salao+em+marilia+Celina+Gon%C3%A7alves+Espa%C3%A7o+de+Beleza/@-22.2172,-49.95001,13z/data=!4m6!3m5!1s0x868189e58003014d:0xf585fbf2f358ff7a!8m2!3d-22.2285422!4d-49.936316!16s%2Fg%2F11yrw0kqs3?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" style="color:inherit">Ver no Google Maps</a></div></footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Salao em marilia Celina Gonçalves Espaço de Beleza","telephone":"(14) 99682-1561","address":{"@type":"PostalAddress","streetAddress":"Av. Féres Matar, 31","addressLocality":"Marília","addressRegion":"São Paulo","postalCode":"17521-460","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":5,"reviewCount":11},"image":["assets/foto-1.jpg","assets/foto-2.jpg","assets/foto-3.jpg","assets/foto-4.jpg"],"geo":{"@type":"GeoCoordinates","latitude":-22.2285422,"longitude":-49.936316},"sameAs":["https://www.google.com/maps/place/Salao+em+marilia+Celina+Gon%C3%A7alves+Espa%C3%A7o+de+Beleza/@-22.2172,-49.95001,13z/data=!4m6!3m5!1s0x868189e58003014d:0xf585fbf2f358ff7a!8m2!3d-22.2285422!4d-49.936316!16s%2Fg%2F11yrw0kqs3?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"],"hasMap":"https://www.google.com/maps/place/Salao+em+marilia+Celina+Gon%C3%A7alves+Espa%C3%A7o+de+Beleza/@-22.2172,-49.95001,13z/data=!4m6!3m5!1s0x868189e58003014d:0xf585fbf2f358ff7a!8m2!3d-22.2285422!4d-49.936316!16s%2Fg%2F11yrw0kqs3?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D","identifier":"ChIJTQEDgOWJgYYRev9Y8_L7hfU / 17691823732078215034 / 0x868189e58003014d:0xf585fbf2f358ff7a","knowsAbout":["Cabeleireiro"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:00","closes":"18:00"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"Camila Regina"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Amei o atendimento. E o resultado do meu cabelo foi impecável. Amo","datePublished":"2026-01-05T02:10:38.744959Z"},{"@type":"Review","author":{"@type":"Person","name":"Magno Monteiro Gonçalves"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Amei o espaço e lindo e o atendimento perfeito e muito profissional,  obrogado Celina.","datePublished":"2026-01-02T03:54:55.384804Z"},{"@type":"Review","author":{"@type":"Person","name":"isabelle leandro"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Salão maravilhoso, atendimento impecável, e trabalho excelente, atendeu todas as minhas expectativas","datePublished":"2026-01-02T00:54:13.745264Z"},{"@type":"Review","author":{"@type":"Person","name":"Haydee Faria"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Parabéns pelo seu desempenho,vc é ótima, amei meu cabelo ,super indico","datePublished":"2026-01-02T01:07:17.239989Z"},{"@type":"Review","author":{"@type":"Person","name":"José Ítalo De Vasconcelos"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Trabalho excelente, ótima  profissional, super indico","datePublished":"2026-01-02T01:22:22.86754Z"}]}</script>
+</body>
+</html>
